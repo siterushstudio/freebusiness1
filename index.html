@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Primary">
+        <a class="brand" href="#top" id="nav-brand"></a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#services"></a></li>
+          <li><a href="#about"></a></li>
+          <li><a href="#gallery"></a></li>
+          <li><a href="#testimonials"></a></li>
+          <li><a href="#contact"></a></li>
+        </ul>
+        <a class="nav-cta" href="#contact" id="nav-cta"></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 class="hero-title" id="hero-title"></h1>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" id="hero-cta"></a>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#services" aria-label="Scroll to services">
+          <span class="scroll-hint-mouse" aria-hidden="true">
+            <span class="scroll-hint-wheel"></span>
+          </span>
+        </a>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <header class="section-head">
+            <h2 class="section-title" id="services-title"></h2>
+            <p class="section-lead" id="services-lead"></p>
+          </header>
+          <div class="services-grid" id="services-grid"></div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container about-inner">
+          <header class="section-head section-head--left">
+            <h2 class="section-title" id="about-title"></h2>
+          </header>
+          <div class="about-body" id="about-body"></div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="container">
+          <header class="section-head">
+            <h2 class="section-title" id="gallery-title"></h2>
+            <p class="section-lead" id="gallery-lead"></p>
+          </header>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <header class="section-head">
+            <h2 class="section-title" id="testimonials-title"></h2>
+            <p class="section-lead" id="testimonials-lead"></p>
+          </header>
+          <div class="testimonials-track" id="testimonials-track"></div>
+        </div>
+      </section>
+
+      <section class="cta-band" id="cta">
+        <div class="container cta-inner">
+          <div class="cta-copy">
+            <h2 class="cta-title" id="cta-title"></h2>
+            <p class="cta-sub" id="cta-sub"></p>
+          </div>
+          <a class="btn btn-on-dark" href="#contact" id="cta-button"></a>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-intro">
+            <header class="section-head section-head--left">
+              <h2 class="section-title" id="contact-title"></h2>
+            </header>
+            <p class="contact-lead" id="contact-lead"></p>
+          </div>
+          <div class="contact-cards">
+            <article class="contact-card">
+              <h3 class="contact-card-title" id="label-phone"></h3>
+              <a class="contact-value" id="contact-phone" href="#"></a>
+            </article>
+            <article class="contact-card">
+              <h3 class="contact-card-title" id="label-address"></h3>
+              <p class="contact-value" id="contact-address"></p>
+            </article>
+            <article class="contact-card">
+              <h3 class="contact-card-title" id="label-hours"></h3>
+              <p class="contact-value" id="contact-hours"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand" id="footer-brand"></p>
+        <p class="footer-note" id="footer-note"></p>
+      </div>
+    </footer>
+
+    <a
+      class="wa-float"
+      id="wa-float"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+        <path
+          fill="currentColor"
+          d="M16.003 3C9.384 3 4 8.384 4 15.003c0 2.35.616 4.59 1.792 6.553L4 29l7.62-1.98A11.9 11.9 0 0016.003 27C22.622 27 28 21.616 28 15.003 28 8.384 22.622 3 16.003 3zm0 2.2c5.52 0 9.997 4.477 9.997 9.803 0 5.326-4.477 9.803-9.997 9.803-1.9 0-3.69-.53-5.22-1.45l-.37-.22-4.45 1.16 1.19-4.34-.24-.39A9.75 9.75 0 016.003 15.003c0-5.326 4.48-9.803 9.997-9.803zm5.48 12.4c-.12-.2-1.02-.5-1.18-.56-.16-.06-.28-.1-.4.1-.12.2-.46.56-.56.68-.1.12-.2.14-.38.04-.18-.1-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.1-.18-.01-.28.08-.37.08-.08.18-.2.26-.3.08-.1.12-.18.18-.3.06-.12.03-.22-.01-.31-.04-.1-.4-.96-.55-1.31-.14-.36-.3-.31-.4-.32l-.34-.01c-.12 0-.31.04-.47.22-.16.18-.6.59-.6 1.44 0 .85.62 1.67.71 1.79.09.12 1.22 1.87 2.96 2.62 1.74.75 1.74.5 2.05.47.31-.03 1.02-.42 1.16-.82.14-.4.14-.75.1-.82-.04-.06-.1-.1-.22-.16z"
+        />
+      </svg>
+    </a>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">
+        ×
+      </button>
+      <img class="lightbox-img" id="lightbox-img" alt="" />
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
